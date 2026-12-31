@@ -2,13 +2,11 @@
 
 Windowsのシステムログ診断ソフト＆簡単な負荷テスト
 
-## ダウンロード
-以下のページから最新の `.zip` ファイルをダウンロードしてください。  
-👉 [最新版をダウンロード（Releasesページへ）](https://github.com/bb-freesoft/bbsystemlogchecker/releases/latest)
+## ダウンロード  
+👉 [最新版をダウンロード](https://github.com/bb-freesoft/bbsystemlogchecker/releases/latest)
 
 ## 動作環境
 - Windows 10 / 11
-- exe単体動作
 
 ## 使い方
 1. ダウンロードした `.zip` ファイルを解凍します。
